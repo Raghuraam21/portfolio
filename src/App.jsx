@@ -202,16 +202,34 @@ function App() {
         </div>
       </section>
 
-      {/* About */}
-      <section id="about" className="max-w-6xl mx-auto px-6 py-20 border-t border-slate-800">
-        <h2 className="text-3xl font-bold text-white mb-5">About Me</h2>
+{/* About */}
+<section
+  id="about"
+  className="max-w-6xl mx-auto px-6 py-20 border-t border-slate-800"
+>
+  <h2 className="text-3xl font-bold text-white mb-5">
+    About Me
+  </h2>
 
-        <p className="text-slate-400 max-w-2xl leading-relaxed">
-          I'm a Computer Science and Engineering graduate from
-          Ramaiah University of Applied Sciences, developing my
-          skills in data analytics and business intelligence.
-        </p>
-      </section>
+  <div className="text-slate-400 max-w-3xl leading-relaxed space-y-4">
+
+    <p>
+      I'm a Computer Science and Engineering graduate from
+      Ramaiah University of Applied Sciences, with a strong
+      interest in Data Analytics and Business Intelligence.
+    </p>
+
+    <p>
+      I enjoy working with data, uncovering patterns and
+      transforming raw information into meaningful insights
+      using SQL, Python, Excel and Power BI. I'm passionate
+      about problem-solving, continuous learning and building
+      practical data-driven solutions.
+    </p>
+
+  </div>
+</section>
+
 
       {/* Skills */}
       <section id="skills" className="max-w-6xl mx-auto px-6 py-20">
