@@ -315,37 +315,7 @@ function App() {
 
     </div>
 
-    {/* Relevant Coursework */}
-
-    <div className="mt-8 pt-6 border-t border-slate-800">
-
-      <h4 className="text-white font-semibold mb-4">
-        Relevant Coursework
-      </h4>
-
-      <div className="flex flex-wrap gap-3">
-
-        {[
-          'Database Systems',
-          'Probability and Statistics',
-          'Data Mining',
-          'Python and Data Structures',
-          'NoSQL, Big Data and Spark',
-          'Artificial Intelligence'
-        ].map((subject) => (
-          <span
-            key={subject}
-            className="bg-blue-500/10 border border-blue-500/20 text-blue-400 px-4 py-2 rounded-lg text-sm"
-          >
-            {subject}
-          </span>
-        ))}
-
       </div>
-
-    </div>
-
-  </div>
 </section>
 
 {/* Beyond Academics */}
