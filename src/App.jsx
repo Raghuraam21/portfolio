@@ -241,6 +241,7 @@ function App() {
         </div>
       </section>
 
+
 {/* Education */}
 <section
   id="education"
@@ -256,7 +257,7 @@ function App() {
 
   <div className="bg-slate-900 border border-slate-800 rounded-2xl p-8 hover:border-blue-500/50 transition">
 
-    <div className="flex flex-wrap justify-between items-start gap-4">
+    <div className="flex flex-wrap justify-between items-start gap-6">
 
       <div>
         <p className="text-blue-400 text-sm font-medium mb-3">
@@ -276,11 +277,150 @@ function App() {
         </p>
       </div>
 
-      <span className="bg-blue-500/10 text-blue-400 px-4 py-2 rounded-lg text-sm">
-        2022 - 2026
-      </span>
+      <div className="flex flex-col gap-3">
+
+        <span className="bg-blue-500/10 text-blue-400 px-4 py-2 rounded-lg text-sm text-center">
+          2022 - 2026
+        </span>
+
+        <div className="bg-blue-500/10 border border-blue-500/20 rounded-xl px-5 py-3 text-center">
+          <p className="text-slate-400 text-xs mb-1">
+            Average SGPA
+          </p>
+
+          <p className="text-2xl font-bold text-blue-400">
+            7.7 / 10
+          </p>
+        </div>
+
+      </div>
 
     </div>
+
+    {/* Relevant Coursework */}
+
+    <div className="mt-8 pt-6 border-t border-slate-800">
+
+      <h4 className="text-white font-semibold mb-4">
+        Relevant Coursework
+      </h4>
+
+      <div className="flex flex-wrap gap-3">
+
+        {[
+          'Database Systems',
+          'Probability and Statistics',
+          'Data Mining',
+          'Python and Data Structures',
+          'NoSQL, Big Data and Spark',
+          'Artificial Intelligence'
+        ].map((subject) => (
+          <span
+            key={subject}
+            className="bg-blue-500/10 border border-blue-500/20 text-blue-400 px-4 py-2 rounded-lg text-sm"
+          >
+            {subject}
+          </span>
+        ))}
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+{/* Beyond Academics */}
+<section
+  id="beyond-academics"
+  className="max-w-6xl mx-auto px-6 py-20 border-t border-slate-800"
+>
+  <h2 className="text-3xl font-bold text-white mb-3">
+    Beyond Academics
+  </h2>
+
+  <p className="text-slate-400 mb-8">
+    A little more about me beyond technical skills.
+  </p>
+
+  <div className="grid md:grid-cols-2 gap-6">
+
+    {/* Languages */}
+    <div className="bg-slate-900 border border-slate-800 rounded-2xl p-8 hover:border-blue-500/50 transition">
+
+      <h3 className="text-xl font-semibold text-white mb-6">
+        Languages
+      </h3>
+
+      {[
+        ['English', 'Read, Write & Speak'],
+        ['Tamil', 'Read, Write & Speak'],
+        ['Telugu', 'Spoken'],
+        ['Kannada', 'Spoken'],
+        ['Hindi', 'Spoken'],
+        ['Malayalam', 'Comprehension']
+      ].map(([language, proficiency]) => (
+        <div
+          key={language}
+          className="flex flex-wrap justify-between items-center gap-2 py-3 border-b border-slate-800 last:border-0"
+        >
+          <span className="text-slate-200 font-medium">
+            {language}
+          </span>
+
+          <span className="text-blue-400 text-sm">
+            {proficiency}
+          </span>
+        </div>
+      ))}
+
+    </div>
+
+    {/* Extracurricular Activities */}
+    <div className="bg-slate-900 border border-slate-800 rounded-2xl p-8 hover:border-blue-500/50 transition">
+
+      <h3 className="text-xl font-semibold text-white mb-6">
+        Extracurricular Activities
+      </h3>
+
+      <div className="mb-6">
+
+        <h4 className="text-lg font-semibold text-white mb-2">
+          Basketball
+        </h4>
+
+        <p className="text-blue-400 text-sm mb-3">
+          College-Level Player
+        </p>
+
+        <p className="text-slate-400 leading-relaxed">
+          Represented my college basketball team,
+          developing teamwork, discipline and
+          competitive spirit.
+        </p>
+
+      </div>
+
+      <div className="border-t border-slate-800 pt-6">
+
+        <h4 className="text-lg font-semibold text-white mb-2">
+          Badminton
+        </h4>
+
+        <p className="text-blue-400 text-sm mb-3">
+          Club-Level Tournament Participant
+        </p>
+
+        <p className="text-slate-400 leading-relaxed">
+          Actively play badminton and participate
+          in club-level tournaments, demonstrating
+          dedication and sportsmanship.
+        </p>
+
+      </div>
+
+    </div>
+
   </div>
 </section>
 
