@@ -418,7 +418,7 @@ function App() {
   id="resume"
   className="max-w-6xl mx-auto px-6 py-16"
 >
-  <div className="bg-gradient-to-r from-slate-900 to-blue-950/40 border border-slate-800 rounded-2xl p-8 md:p-10 flex flex-wrap justify-between items-center gap-6">
+  <div className="bg-gradient-to-r from-slate-900 to-blue-950/40 border border-slate-800 rounded-2xl p-8 md:p-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
 
     <div>
       <h2 className="text-3xl font-bold text-white mb-3">
@@ -426,15 +426,31 @@ function App() {
       </h2>
 
       <p className="text-slate-400 max-w-lg">
-        My professional resume is currently being updated
-        and will be available here soon.
+        Explore my educational background, technical skills
+        and practical experience through data analytics projects.
       </p>
     </div>
 
-    <span className="bg-slate-800 border border-slate-700 text-slate-400 px-6 py-3 rounded-lg">
-      Resume Coming Soon
-    </span>
+    <div className="flex flex-wrap gap-4">
 
+      <a
+        href="/Raghuraam_S_P%20Resume.pdf"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="border border-blue-500 text-blue-400 px-6 py-3 rounded-lg font-medium hover:bg-blue-500/10 transition-all duration-300"
+      >
+        View Resume
+      </a>
+
+      <a
+        href="/Raghuraam_S_P%20Resume.pdf"
+        download="Raghuraam_S_P Resume.pdf"
+        className="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg font-medium transition-all duration-300 hover:-translate-y-1"
+      >
+        Download Resume
+      </a>
+
+    </div>
   </div>
 </section>
 
